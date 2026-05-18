@@ -6,18 +6,11 @@
 
 ## Tech Stack
 
-Orchestration > Apache Airflow
-Storage > PostgreSQL
-Transformation > dbt (Data Build Tool)
-Visualization > Power BI
-Source > Sociolla REST API
-
----
-
-## Architecture Overview
-
-![Aiflow Orchestrarion](assets/airflow.png)
-
+- Docker and Airflow for orchestration
+- Python for data preprocessing
+- PostgreSQL as the data warehouse
+- dbt for transformation (staging > intermediate > marts)
+- Power BI for dashboards
 ---
 
 ## Pipeline Flow
@@ -52,6 +45,13 @@ Source > Sociolla REST API
 `dim_date`
 `fact_product_snapshot` 
 `fact_sku_snapshot` 
+
+
+## Pipeline Overview
+
+![Aiflow Orchestrarion](assets/airflow.png)
+
+---
 
 ### 3. Visualisasi (Power BI)
 
