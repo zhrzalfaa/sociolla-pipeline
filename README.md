@@ -20,7 +20,7 @@ Source > Sociolla REST API
 
 ---
 
-## 🔄 Pipeline Flow
+## Pipeline Flow
 
 ### 1. Extract & Load (Airflow)
 - Melakukan request ke **Sociolla REST API** untuk mengambil data produk, SKU, dan kategori
@@ -118,11 +118,13 @@ docker-compose up -d
 # 2. Setup Airflow 
 airflow dags trigger sociolla_pipeline.py
 
+
+
 ## Author
 
 **Zahrah Zalfah Aslim**  
 (https://linkedin.com/in/zahrah-zalfah-aslim)
 
----
 
-*Project ini dibuat sebagai portfolio data engineering 
+
+**Project ini dibuat sebagai portfolio data engineering**
