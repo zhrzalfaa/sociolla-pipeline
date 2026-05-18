@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+.env/
+
+# Environment Variables
+.env
+
+# Airflow
+airflow/logs/
+airflow/plugins/__pycache__/
+airflow/airflow.db
+
+# dbt
+dbt_packages/
+target/
+logs/
+
+# VSCode
+.vscode/
+
+# MacOS
+.DS_Store
+
+# Raw Data
+raw/*.json
+raw/*.csv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Docker
+postgres_data/
+
+# Temporary Files
+*.tmp
+*.log
