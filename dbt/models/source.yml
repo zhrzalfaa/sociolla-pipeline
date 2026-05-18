@@ -1,0 +1,54 @@
+version: 2
+
+sources:
+  - name: sociolla_raw
+    description: >
+      Raw Sociolla product data loaded from Airflow into PostgreSQL schema raw.
+
+    schema: raw
+    loaded_at_field: loaded_at
+
+    freshness:
+      warn_after: { count: 24, period: hour }
+      error_after: { count: 48, period: hour }
+
+    tables:
+      - name: sociolla_products
+        description: Raw product table from Sociolla API
+
+        columns:
+          - name: _id
+            description: Product ID from source system
+            tests:
+              - not_null
+
+          - name: name
+            description: Product name
+            tests:
+              - not_null
+
+          - name: is_active
+            description: Active flag
+
+          - name: is_dangerous
+            description: Safety flag
+
+          - name: brand
+            description: Brand object (JSON string)
+
+          - name: default_category
+            description: Main category object (JSON string)
+
+          - name: review_stats
+            description: Review aggregated metrics (JSON string)
+
+          - name: combinations
+            description: SKU/variant list (JSON string)
+
+          - name: categories
+            description: Category array (JSON string)
+
+          - name: loaded_at
+            description: Load timestamp
+            tests:
+              - not_null

@@ -1,0 +1,88 @@
+[0m14:07:58.795324 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021073A463D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021072720AD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002107094F310>]}
+
+
+============================== 14:07:58.834600 | dff5d505-7c5c-4473-a1ed-925f510eb736 ==============================
+[0m14:07:58.834600 [info ] [MainThread]: Running with dbt=1.8.2
+[0m14:07:58.837506 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': '.', 'debug': 'False', 'warn_error': 'None', 'log_path': 'logs', 'version_check': 'True', 'fail_fast': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'invocation_command': 'dbt run --profiles-dir .', 'introspect': 'True', 'static_parser': 'True', 'target_path': 'None', 'log_format': 'default', 'send_anonymous_usage_stats': 'True'}
+[0m14:07:58.842806 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\user\project-de\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m14:07:58.845410 [debug] [MainThread]: Command `dbt run` failed at 14:07:58.844375 after 0.13 seconds
+[0m14:07:58.846375 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000210739FFA90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000210739FF9D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000210739FF850>]}
+[0m14:07:58.847370 [debug] [MainThread]: Flushing usage events
+[0m14:46:27.834910 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001873BF20BD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001873BF20890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001873BF20390>]}
+
+
+============================== 14:46:27.840398 | bd8daeaf-a3f2-4caf-812c-467b08aa31a4 ==============================
+[0m14:46:27.840398 [info ] [MainThread]: Running with dbt=1.8.2
+[0m14:46:27.841648 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'debug': 'False', 'profiles_dir': '.', 'log_path': 'logs', 'version_check': 'True', 'fail_fast': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'invocation_command': 'dbt debug --profiles-dir .', 'log_format': 'default', 'introspect': 'True', 'target_path': 'None', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m14:46:27.872923 [info ] [MainThread]: dbt version: 1.8.2
+[0m14:46:27.873552 [info ] [MainThread]: python version: 3.11.9
+[0m14:46:27.874556 [info ] [MainThread]: python path: C:\Users\user\project-de\venv\Scripts\python.exe
+[0m14:46:27.874556 [info ] [MainThread]: os info: Windows-10-10.0.19045-SP0
+[0m14:46:27.875553 [info ] [MainThread]: Using profiles dir at .
+[0m14:46:27.875553 [info ] [MainThread]: Using profiles.yml file at .\profiles.yml
+[0m14:46:27.876554 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\user\project-de\dbt_project.yml
+[0m14:46:27.877553 [info ] [MainThread]: Configuration:
+[0m14:46:27.877553 [info ] [MainThread]:   profiles.yml file [[31mERROR not found[0m]
+[0m14:46:27.878557 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m14:46:27.879499 [info ] [MainThread]: Required dependencies:
+[0m14:46:27.880004 [debug] [MainThread]: Executing "git --help"
+[0m14:46:27.886576 [info ] [MainThread]:  - git [[31mERROR[0m]
+
+[0m14:46:27.887578 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m14:46:27.887578 [info ] [MainThread]: [31m3 checks failed:[0m
+[0m14:46:27.888577 [info ] [MainThread]: dbt looked for a profiles.yml file in .\profiles.yml, but did
+not find one. For more information on configuring your profile, consult the
+documentation:
+
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m14:46:27.889779 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\user\project-de\dbt_project.yml> not found
+
+[0m14:46:27.890781 [info ] [MainThread]: Error from git --help: Could not find command, ensure it is in the user's PATH and that the user has permissions to run it: "git"
+
+[0m14:46:27.892791 [debug] [MainThread]: Command `dbt debug` failed at 14:46:27.891784 after 0.13 seconds
+[0m14:46:27.892791 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001873BF20A10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001873BF211D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001873BF21C50>]}
+[0m14:46:27.894142 [debug] [MainThread]: Flushing usage events
+[0m13:30:47.512255 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000295C4832B10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000295C55DBB90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000295C2AF3150>]}
+
+
+============================== 13:30:47.529630 | ccb4a30e-2559-4213-ac0e-98ed4ac089aa ==============================
+[0m13:30:47.529630 [info ] [MainThread]: Running with dbt=1.8.2
+[0m13:30:47.534301 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': 'C:\\Users\\user\\.dbt', 'version_check': 'True', 'warn_error': 'None', 'log_path': 'logs', 'debug': 'False', 'fail_fast': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'log_format': 'default', 'invocation_command': 'dbt debug', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'introspect': 'True', 'target_path': 'None', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m13:30:47.581428 [info ] [MainThread]: dbt version: 1.8.2
+[0m13:30:47.582438 [info ] [MainThread]: python version: 3.11.9
+[0m13:30:47.584092 [info ] [MainThread]: python path: C:\Users\user\project-de\venv\Scripts\python.exe
+[0m13:30:47.584445 [info ] [MainThread]: os info: Windows-10-10.0.19045-SP0
+[0m13:30:47.585475 [info ] [MainThread]: Using profiles dir at C:\Users\user\.dbt
+[0m13:30:47.586474 [info ] [MainThread]: Using profiles.yml file at C:\Users\user\.dbt\profiles.yml
+[0m13:30:47.587437 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\user\project-de\dbt_project.yml
+[0m13:30:47.588437 [info ] [MainThread]: Configuration:
+[0m13:30:47.589441 [info ] [MainThread]:   profiles.yml file [[31mERROR not found[0m]
+[0m13:30:47.590440 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m13:30:47.591436 [info ] [MainThread]: Required dependencies:
+[0m13:30:47.591436 [debug] [MainThread]: Executing "git --help"
+[0m13:30:47.600016 [info ] [MainThread]:  - git [[31mERROR[0m]
+
+[0m13:30:47.601094 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m13:30:47.602096 [info ] [MainThread]: [31m3 checks failed:[0m
+[0m13:30:47.603157 [info ] [MainThread]: dbt looked for a profiles.yml file in C:\Users\user\.dbt\profiles.yml, but did
+not find one. For more information on configuring your profile, consult the
+documentation:
+
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m13:30:47.604159 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\user\project-de\dbt_project.yml> not found
+
+[0m13:30:47.604159 [info ] [MainThread]: Error from git --help: Could not find command, ensure it is in the user's PATH and that the user has permissions to run it: "git"
+
+[0m13:30:47.606158 [debug] [MainThread]: Command `dbt debug` failed at 13:30:47.606158 after 0.19 seconds
+[0m13:30:47.607280 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000295C5BDF850>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000295C5BAF9D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000295C5BAF790>]}
+[0m13:30:47.608324 [debug] [MainThread]: Flushing usage events

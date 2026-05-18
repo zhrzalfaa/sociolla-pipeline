@@ -1,0 +1,8 @@
+requests==2.32.3
+pandas==2.3.3
+psycopg2-binary==2.9.9
+SQLAlchemy==1.4.54
+dbt-core==1.9.5
+dbt-postgres==1.9.1
+python-dotenv==1.0.1
+mashumaro==3.13.0

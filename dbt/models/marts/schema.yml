@@ -1,0 +1,62 @@
+version: 2
+
+models:
+  - name: dim_product
+    description: >
+      Dimensi produk. Satu baris per produk aktif.
+      Digunakan untuk analisis performa per produk
+    config:
+      materialized: table
+      schema: marts
+
+  - name: dim_brand
+    description: >
+      Dimensi brand. Satu baris per brand unik.
+      Digunakan untuk analisis performa per brand
+
+    config:
+      materialized: table
+      schema: marts
+
+  - name: dim_category
+    description: >
+      Dimensi kategori. Satu baris per kategori unik.
+      Digunakan sebagai analisis performa per kategori
+    config:
+      materialized: table
+      schema: marts
+
+  - name: dim_sku
+    description: >
+      Dimensi SKU / variant produk. Satu baris per kombinasi aktif.
+      Digunakan untuk analisis harga, stok, flag diskon, dan status BPOM expire per SKU.
+    config:
+      materialized: table
+      schema: marts
+
+  - name: dim_date
+    description: >
+      Dimensi tanggal. Dibuat dari review_last_updated_at di stg_products.
+      Digunakan untuk analisis tren per waktu.
+    config:
+      materialized: table
+      schema: marts
+
+  - name: fact_product_snapshot
+    description: >
+      Fact table untuk metrik review per produk.
+      Berisi avg_rating, total_reviews, repurchase, dan sub-rating.
+      Digunakan untuk KPI review, trend bulanan, dan top produk by rating.
+    config:
+      materialized: table
+      schema: marts
+
+ 
+  - name: fact_sku_snapshot
+    description: >
+      Fact table untuk metrik inventory dan harga per SKU.
+      Berisi price, discount, availability_status, dan bpom_status.
+      Digunakan untuk analisis stok, BPOM tracker, dan harga asli vs diskon.
+    config:
+      materialized: table
+      schema: marts

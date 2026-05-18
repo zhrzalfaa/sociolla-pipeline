@@ -1,0 +1,13 @@
+sociolla_project:
+  target: dev
+
+  outputs:
+    dev:
+      type: postgres
+      host: postgres_sociolla
+      user: postgres
+      password: postgres
+      port: 5432
+      dbname: sociolla_dw
+      schema: marts
+      threads: 1

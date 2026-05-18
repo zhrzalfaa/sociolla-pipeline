@@ -1,0 +1,100 @@
+version: 2
+
+models:
+  - name: int_brand_base
+    columns:
+      - name: brand_id
+        tests: [unique, not_null]
+
+      - name: brand_name
+        tests: [not_null]
+
+
+      - name: updated_at
+        tests: [not_null]
+
+
+
+  - name: int_product_base
+    columns:
+      - name: product_id
+        tests: [unique, not_null]
+
+      - name: brand_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('int_brand_base')
+              field: brand_id
+
+      - name: avg_rating
+        tests:
+          - dbt_utils.accepted_range:
+              min_value: 0
+              max_value: 5
+
+      - name: total_reviews
+        tests: [not_null]
+
+  - name: bridge_product_category
+    columns:
+      - name: product_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('int_product_base')
+              field: product_id
+
+      - name: category_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_category')
+              field: category_id
+
+    tests:
+      - dbt_utils.unique_combination_of_columns:
+          combination_of_columns:
+            - product_id
+            - category_id
+
+  - name: int_product_category
+    columns:
+      - name: product_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('int_product_base')
+              field: product_id
+
+      - name: category_id
+        tests:
+          - not_null
+
+      - name: category_name
+        tests: [not_null]
+
+        
+  - name: int_product_inventory
+    columns:
+      - name: combination_id
+        tests: [unique, not_null]
+
+      - name: product_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('int_product_base')
+              field: product_id
+
+      - name: price
+        tests: [not_null]
+
+      - name: availability_status
+        tests:
+          - accepted_values:
+              values:
+                - in_stock
+                - low_stock
+                - out_of_stock
+                - unknown
