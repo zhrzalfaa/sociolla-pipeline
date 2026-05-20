@@ -1,6 +1,6 @@
 # Sociolla Product Pipeline
 
-> End to end data engineering project from REST API extraction to Power BI dashboards covering inventory analysis and brand performance for Sociolla, Indonesia's leading beauty e-commerce platform.
+> Project data engineering end-to-end mulai dari ekstraksi data REST API hingga dashboard Power BI yang mencakup analisis inventory dan brand performance untuk Sociolla. Dalam project ini saya menggunakan Python dengan membangun pipeline dengan mengekstrak data API, memproses JSON menjadi database terstruktur di PostgreSQL, kemudian menggunakan dbt untuk mentransformasikan data menjadi model fact dan dimension untuk kebutuhan analisis. Tahap terakhir adalah membuat dashboard bisnis interaktif menggunakan Power BI guna mengidentifikasi key insights serta memberikan solusi bisnis.
 
 ---
 
@@ -117,7 +117,7 @@ docker-compose up -d
 
 # 2. Setup Airflow 
 airflow dags trigger sociolla_pipeline.py
-
+```
 
 
 ## Author
